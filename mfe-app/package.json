@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "start": "webpack serve --open",
-    "build": "webpack"
+    "build": "webpack",
+    "start-s": "webpack serve --open --standalone"
   },
   "dependencies": {
     "react": "^19.0.0",
